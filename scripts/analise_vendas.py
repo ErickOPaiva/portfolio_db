@@ -1,8 +1,3 @@
-"""Análise exploratória + exportação do relatório de vendas.
-
-Rodar na raiz do projeto:  python -m scripts.analise_vendas
-Gera: data/exports/relatorio_vendas.(csv|xlsx) e docs/vendas_por_cliente.png
-"""
 from pathlib import Path
 
 import matplotlib.pyplot as plt

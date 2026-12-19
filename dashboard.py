@@ -1,4 +1,3 @@
-"""Dashboard de BI de vendas. Rodar com:  streamlit run dashboard.py"""
 import pandas as pd
 import streamlit as st
 
@@ -39,7 +38,6 @@ if df_raw.empty:
     st.warning("Nenhuma venda encontrada no banco de dados.")
     st.stop()
 
-# ---------- Sidebar / filtros ----------
 with st.sidebar:
     st.markdown(f"### {APP_ICON} {APP_NAME}")
     st.markdown("---")
@@ -61,7 +59,6 @@ if df.empty:
     st.info("Nenhuma venda para esse filtro. Tente outra combinação.")
     st.stop()
 
-# ---------- Cabeçalho e KPIs ----------
 st.markdown(f"""
 <div class="dash-header">
     <p class="dash-title">⚡ {APP_NAME}</p>
@@ -82,7 +79,6 @@ for col, (label, value, caption) in zip(st.columns(5), kpis):
 
 st.markdown("<br>", unsafe_allow_html=True)
 
-# ---------- Gráficos ----------
 col_a, col_b = st.columns([3, 2])
 with col_a:
     st.markdown('<p class="section-title">Receita Mensal</p>', unsafe_allow_html=True)
@@ -99,7 +95,6 @@ with col_d:
     st.markdown('<p class="section-title">Top 10 Produtos</p>', unsafe_allow_html=True)
     st.plotly_chart(charts.top_products(df), width="stretch")
 
-# ---------- Tabela ----------
 st.markdown('<p class="section-title">Histórico de Transações</p>', unsafe_allow_html=True)
 df_display = (
     df[["data_venda", "cliente", "produto", "categoria", "quantidade", "preco", "total"]]

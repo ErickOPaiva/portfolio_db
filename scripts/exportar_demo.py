@@ -1,11 +1,3 @@
-"""Exporta as vendas do MySQL para data/demo/vendas_demo.csv (dados da demo online).
-
-Rodar na raiz do projeto:
-    python -m scripts.exportar_demo
-    python -m scripts.exportar_demo --anonimizar   # troca nomes por "Cliente 01", "Cliente 02"...
-
-Depois faça commit do CSV: ele é o que a demo na nuvem usa no lugar do MySQL.
-"""
 import argparse
 
 from utils.database import DEMO_CSV, get_engine, load_sales

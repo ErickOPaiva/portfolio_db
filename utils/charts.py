@@ -1,4 +1,3 @@
-"""Funções que montam os gráficos Plotly do dashboard (recebem um DataFrame de vendas)."""
 import pandas as pd
 import plotly.graph_objects as go
 

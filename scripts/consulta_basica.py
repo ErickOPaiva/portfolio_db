@@ -1,7 +1,3 @@
-"""Primeira consulta ao banco (versão didática): lista clientes, produtos e gasto por cliente.
-
-Rodar na raiz do projeto:  python -m scripts.consulta_basica
-"""
 import pandas as pd
 
 from utils.database import get_engine

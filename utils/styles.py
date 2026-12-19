@@ -1,4 +1,3 @@
-"""Tema visual do dashboard: CSS, paleta e layout padrão dos gráficos."""
 import copy
 
 APP_NAME = "LokiSales BI"
@@ -27,11 +26,7 @@ CHART_LAYOUT = dict(
 
 
 def chart_layout(**overrides) -> dict:
-    """Layout padrão + ajustes. Eixos (xaxis/yaxis) são mesclados, não substituídos.
-
-    Evita o erro "multiple values for keyword argument 'xaxis'" que acontece
-    ao fazer update_layout(**CHART_LAYOUT, xaxis=...).
-    """
+  
     cfg = copy.deepcopy(CHART_LAYOUT)
     for key, value in overrides.items():
         if isinstance(value, dict) and isinstance(cfg.get(key), dict):

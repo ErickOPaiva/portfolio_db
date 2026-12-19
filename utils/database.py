@@ -1,7 +1,3 @@
-"""Conexão com o MySQL e consulta principal de vendas.
-
-As credenciais vêm do arquivo .env (veja .env.example); nada de senha no código.
-"""
 import os
 from pathlib import Path
 from urllib.parse import quote_plus
