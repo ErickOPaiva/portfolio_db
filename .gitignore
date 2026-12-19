@@ -1,0 +1,17 @@
+# Segredos
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Arquivos gerados pelos scripts
+data/exports/
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store

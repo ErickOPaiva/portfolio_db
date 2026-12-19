@@ -1,0 +1,43 @@
+venda_id,cliente,produto,categoria,preco,quantidade,total,data_venda
+1,Cliente 03,Processador AMD Ryzen 5 3500X,Processadores,899.9,1,899.9,2024-01-05
+2,Cliente 03,Placa de Vídeo RX 6600 XT 8GB,Placas de Vídeo,1799.9,1,1799.9,2024-01-05
+3,Cliente 03,Memória RAM 16GB DDR4 3200MHz Kingston,Memória RAM,249.9,2,499.8,2024-01-05
+4,Cliente 03,SSD 480GB SATA Kingston A400,Armazenamento,199.9,1,199.9,2024-01-05
+5,Cliente 03,Fonte 650W 80 Plus Bronze,Fontes,399.9,1,399.9,2024-01-05
+6,Cliente 09,Processador AMD Ryzen 5 5600X,Processadores,1299.9,1,1299.9,2024-01-10
+9,Cliente 09,SSD 1TB NVMe Samsung 980,Armazenamento,399.9,1,399.9,2024-01-10
+7,Cliente 09,Placa de Vídeo RTX 3060 12GB,Placas de Vídeo,2199.9,1,2199.9,2024-01-10
+8,Cliente 09,Memória RAM 32GB DDR4 3600MHz Kingston,Memória RAM,459.9,1,459.9,2024-01-10
+10,Cliente 09,"Monitor 24"" 144Hz Full HD",Monitores,1299.9,1,1299.9,2024-01-10
+11,Cliente 08,Processador AMD Ryzen 7 5800X,Processadores,1899.9,1,1899.9,2024-01-15
+14,Cliente 08,SSD 2TB NVMe Samsung 990 Pro,Armazenamento,799.9,1,799.9,2024-01-15
+12,Cliente 08,Placa de Vídeo RTX 4060 8GB,Placas de Vídeo,2899.9,1,2899.9,2024-01-15
+13,Cliente 08,Memória RAM 32GB DDR4 3600MHz Kingston,Memória RAM,459.9,2,919.8,2024-01-15
+15,Cliente 08,"Monitor 27"" 165Hz QHD IPS",Monitores,2199.9,1,2199.9,2024-01-15
+16,Cliente 08,Fonte 750W 80 Plus Gold,Fontes,549.9,1,549.9,2024-01-15
+17,Cliente 06,Processador Intel Core i5-12400F,Processadores,1099.9,1,1099.9,2024-02-01
+18,Cliente 06,Placa de Vídeo RX 6700 XT 12GB,Placas de Vídeo,2499.9,1,2499.9,2024-02-01
+20,Cliente 06,SSD 480GB SATA Kingston A400,Armazenamento,199.9,1,199.9,2024-02-01
+19,Cliente 06,Memória RAM 16GB DDR4 3200MHz Kingston,Memória RAM,249.9,2,499.8,2024-02-01
+21,Cliente 04,Teclado Redragon Kumara RGB,Periféricos,189.9,1,189.9,2024-02-10
+22,Cliente 04,Mouse Redragon Cobra FPS,Periféricos,149.9,1,149.9,2024-02-10
+23,Cliente 04,Headset Redragon Zeus 7.1,Periféricos,259.9,1,259.9,2024-02-10
+24,Cliente 07,Processador AMD Ryzen 5 5600X,Processadores,1299.9,1,1299.9,2024-02-15
+25,Cliente 07,Placa de Vídeo RTX 3060 12GB,Placas de Vídeo,2199.9,1,2199.9,2024-02-15
+26,Cliente 07,Memória RAM 16GB DDR4 3200MHz Kingston,Memória RAM,249.9,2,499.8,2024-02-15
+27,Cliente 07,SSD 1TB NVMe Samsung 980,Armazenamento,399.9,1,399.9,2024-02-20
+30,Cliente 01,Mouse Redragon Cobra FPS,Periféricos,149.9,1,149.9,2024-03-01
+29,Cliente 01,Teclado Redragon Kumara RGB,Periféricos,189.9,1,189.9,2024-03-01
+28,Cliente 01,"Monitor 24"" 144Hz Full HD",Monitores,1299.9,1,1299.9,2024-03-01
+33,Cliente 10,Memória RAM 16GB DDR4 3200MHz Kingston,Memória RAM,249.9,2,499.8,2024-03-10
+32,Cliente 10,Placa de Vídeo RX 6600 XT 8GB,Placas de Vídeo,1799.9,1,1799.9,2024-03-10
+31,Cliente 10,Processador AMD Ryzen 5 3500X,Processadores,899.9,1,899.9,2024-03-10
+34,Cliente 10,SSD 480GB SATA Kingston A400,Armazenamento,199.9,1,199.9,2024-03-15
+35,Cliente 02,Placa de Vídeo RTX 4060 8GB,Placas de Vídeo,2899.9,1,2899.9,2024-03-20
+37,Cliente 02,Headset Redragon Zeus 7.1,Periféricos,259.9,1,259.9,2024-03-20
+36,Cliente 02,"Monitor 27"" 165Hz QHD IPS",Monitores,2199.9,1,2199.9,2024-03-20
+39,Cliente 05,Placa de Vídeo RX 6700 XT 12GB,Placas de Vídeo,2499.9,1,2499.9,2024-04-01
+40,Cliente 05,Memória RAM 32GB DDR4 3600MHz Kingston,Memória RAM,459.9,2,919.8,2024-04-01
+38,Cliente 05,Processador AMD Ryzen 7 5800X,Processadores,1899.9,1,1899.9,2024-04-01
+41,Cliente 05,SSD 2TB NVMe Samsung 990 Pro,Armazenamento,799.9,1,799.9,2024-04-01
+42,Cliente 05,Fonte 750W 80 Plus Gold,Fontes,549.9,1,549.9,2024-04-05
