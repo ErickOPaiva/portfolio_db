@@ -2,7 +2,7 @@
 
 Dashboard de Business Intelligence para vendas de componentes e periféricos gamer, com dados em MySQL e visualização interativa em Streamlit + Plotly.
 
-🔗 **Demo online:** _(cole aqui o link do Streamlit Cloud depois do deploy)_
+🔗 **Demo online:** _(https://erick-lokisales.streamlit.app)_
 
 ![Dashboard](docs/dashboard.png)
 
